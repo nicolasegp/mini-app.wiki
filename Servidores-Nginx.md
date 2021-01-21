@@ -16,7 +16,7 @@ server {
 
 ## try_files y subdominios
 
-En caso de tener nuestro mini proyecto en un subdominio debemos cambiar un poco el archivo Por ejemplo, si estamos en el subdominio /api debemos colocar lo siguiente:
+En caso de tener nuestro mini proyecto en un subdominio debemos cambiar un poco el archivo Por ejemplo, si estamos en el subdominio `/api` debemos colocar lo siguiente:
 
 ```nginx
 server {
